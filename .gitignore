@@ -10,3 +10,7 @@ wheels/
 .venv
 
 .env
+
+# Runs and wandb
+runs/
+wandb/
